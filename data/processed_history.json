@@ -88,7 +88,8 @@
       "https://80000hours.org/podcast/episodes/julian-gewirtz-china-us-ai-deal",
       "https://80000hours.org/career-reviews/national-security",
       "https://80000hours.org/articles/earning-to-give",
-      "https://80000hours.org/podcast/episodes/paul-christiano-hinton-lectures"
+      "https://80000hours.org/podcast/episodes/paul-christiano-hinton-lectures",
+      "https://80000hours.org/podcast/episodes/ai-safety-pivot-2027"
     ],
     "https://blog.givewell.org/feed/": [
       "https://blog.givewell.org/2026/02/19/podcast-episode-24-testing-new-strategies-to-increase-vaccination-coverage",
@@ -131,7 +132,8 @@
       "https://blog.givewell.org/2026/10/30/october-2026-updates",
       "https://blog.givewell.org/2026/11/05/bringing-routine-vaccines-closer-to-children-in-the-democratic-republic-of-the-congo-drc",
       "https://blog.givewell.org/2026/11/12/help-us-respond-to-enormous-global-needs-why-were-recommending-the-all-grants-fund",
-      "https://blog.givewell.org/2026/11/19/looking-ahead-to-the-next-generation-of-malaria-tools"
+      "https://blog.givewell.org/2026/11/19/looking-ahead-to-the-next-generation-of-malaria-tools",
+      "https://blog.givewell.org/2026/11/30/3-5-billion-in-new-commitments"
     ],
     "https://waitbutwhy.com/feed": [
       "https://waitbutwhy.com/2025/11/bhutan.html",
@@ -443,7 +445,8 @@
       "https://seths.blog/2026/11/up-to-us",
       "https://seths.blog/2026/11/draft-your-own-team",
       "https://seths.blog/2026/11/unreasonable-effort",
-      "https://seths.blog/2026/11/the-first-rule-of-freelancing"
+      "https://seths.blog/2026/11/the-first-rule-of-freelancing",
+      "https://seths.blog/2026/11/conflict-might-be-their-goal"
     ],
     "https://fs.blog/feed/": [
       "https://fs.blog/knowledge-project-podcast/outliers-jw-marriott",
@@ -1255,7 +1258,12 @@
       "https://nautil.us/astronomers-have-found-a-star-system-that-should-not-exist-1287107",
       "https://nautil.us/the-next-frontier-for-cancer-research-space-1287099",
       "https://nautil.us/this-ancient-egyptian-curse-ritual-ended-up-in-a-garbage-heap-1287114",
-      "https://nautil.us/these-are-the-hottest-things-1287054"
+      "https://nautil.us/these-are-the-hottest-things-1287054",
+      "https://nautil.us/blue-whales-at-the-bottom-of-the-earth-are-on-the-road-to-recovery-1287193",
+      "https://nautil.us/this-mexican-hairy-dwarf-porcupine-glows-in-the-dark-1287189",
+      "https://nautil.us/how-mindfulness-can-make-monsters-out-of-machiavellian-coworkers-1287186",
+      "https://nautil.us/from-solving-to-digesting-how-mathematicians-can-adapt-to-the-dramatic-changes-ai-has-brought-to-their-field-1287177",
+      "https://nautil.us/secrets-of-a-superfruit-the-acai-genome-gets-decoded-1287172"
     ],
     "https://nav.al/rss": [
       "https://nav.al/in-the-arena",
@@ -1786,7 +1794,8 @@
       "https://www.noemamag.com/the-shenzhen-summit-supplants-yalta",
       "https://www.noemamag.com/the-end-of-extraction",
       "https://www.noemamag.com/what-chinas-gene-editing-deaths-reveal-about-its-biotech-industry",
-      "https://www.noemamag.com/when-ais-become-unruly-swarms"
+      "https://www.noemamag.com/when-ais-become-unruly-swarms",
+      "https://www.noemamag.com/the-road-to-modernity-leads-west-from-china"
     ],
     "https://dynomight.net/feed.xml": [
       "https://dynomight.net/chicken",
@@ -2553,7 +2562,8 @@
       "https://www.quantamagazine.org/how-m-c-eschers-art-creates-bizarre-mathematical-worlds-20261118",
       "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125",
       "https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123",
-      "https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120"
+      "https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120",
+      "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130"
     ],
     "https://www.worksinprogress.news/feed": [
       "https://www.worksinprogress.news/p/sunscreen-for-the-planet-by-daniele",
@@ -5561,6 +5571,16 @@
     "808365da1b548c9d85768fd751b26a68d1be252b",
     "4b8c4cf17e3d0dad24f81bc20335c47f59f43d5d",
     "a48d137ddcdec5287b026bb0739a79478d9b1c0b",
-    "070ca9c9510eb7066a55dfa48f555528388e14dc"
+    "070ca9c9510eb7066a55dfa48f555528388e14dc",
+    "4e795bef23db6fb0fd97bf95e1692af4af73d075",
+    "4255151f36d61e53f55f332925f3c61869fb9c29",
+    "68501ecda21670be129a76825433ddbc5c8aa799",
+    "a69b3f59b1be0a0da96f2978ebb22120a10061da",
+    "898c05f1e5c93dc244143dfec2c03c6cd507f12e",
+    "1bea30f3a2a67a89c159104917641f6e828389bd",
+    "e35ef1c5c7ee9c0d7e511612889b212db9e8ecf0",
+    "e9f25dbfc4f0ca53466dec0042bb639541c559bf",
+    "2333c6c0514941ad03a7b1e95164597e18dc2fdf",
+    "4c3ca4bae7efc05734d6c6b219c7d6d6d0e88f91"
   ]
 }
