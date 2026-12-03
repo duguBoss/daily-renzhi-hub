@@ -447,7 +447,9 @@
       "https://seths.blog/2026/11/unreasonable-effort",
       "https://seths.blog/2026/11/the-first-rule-of-freelancing",
       "https://seths.blog/2026/11/conflict-might-be-their-goal",
-      "https://seths.blog/2026/12/headline-news"
+      "https://seths.blog/2026/12/headline-news",
+      "https://seths.blog/2026/12/what-does-it-want-2",
+      "https://seths.blog/2026/12/i-know-how-you-did-that"
     ],
     "https://fs.blog/feed/": [
       "https://fs.blog/knowledge-project-podcast/outliers-jw-marriott",
@@ -482,7 +484,8 @@
       "https://fs.blog/knowledge-project-podcast/outliers-kc-irving",
       "https://fs.blog/knowledge-project-podcast/jon-mcneill",
       "https://fs.blog/knowledge-project-podcast/bing-gordon",
-      "https://fs.blog/knowledge-project-podcast/outliers-david-ogilvy"
+      "https://fs.blog/knowledge-project-podcast/outliers-david-ogilvy",
+      "https://fs.blog/knowledge-project-podcast/ron-johnson"
     ],
     "https://nautil.us/feed": [
       "https://nautil.us/baby-boomers-are-a-transition-generation-in-our-longevity-crisis-1278749",
@@ -1272,7 +1275,13 @@
       "https://nautil.us/this-new-snake-has-a-jaw-dropping-feeding-mode-1287244",
       "https://nautil.us/theres-a-cosmic-cats-tail-stretching-across-93-billion-miles-of-space-1287215",
       "https://nautil.us/meditations-on-death-the-energy-fueling-lifes-evolution-and-memoirs-of-antarctic-travelers-8-books-were-excited-to-crack-open-this-december-1287204",
-      "https://nautil.us/how-mammals-evolved-their-signature-strut-1287196"
+      "https://nautil.us/how-mammals-evolved-their-signature-strut-1287196",
+      "https://nautil.us/can-physics-help-you-avoid-getting-sick-from-long-holiday-shopping-lines-1287290",
+      "https://nautil.us/how-made-up-words-help-us-understand-each-other-1287287",
+      "https://nautil.us/ancient-scorpion-fossil-is-the-oldest-yet-found-in-north-america-1287284",
+      "https://nautil.us/the-engineering-marvels-of-the-perfectly-imperfect-eggshell-1287281",
+      "https://nautil.us/the-u-s-china-moon-race-has-reached-a-critical-stage-as-beijing-prepares-to-test-its-new-rocket-and-lunar-ship-1287275",
+      "https://nautil.us/photographer-captures-dramatic-shots-of-a-caribou-carrying-a-dead-rival-in-its-antlers-1287270"
     ],
     "https://nav.al/rss": [
       "https://nav.al/in-the-arena",
@@ -2375,7 +2384,9 @@
       "https://www.astralcodexten.com/p/open-thread-461",
       "https://www.astralcodexten.com/p/anima-bicameral",
       "https://www.astralcodexten.com/p/book-review-contest-2026-winners",
-      "https://www.astralcodexten.com/p/open-thread-462"
+      "https://www.astralcodexten.com/p/open-thread-462",
+      "https://www.astralcodexten.com/p/the-project-of-software-has-always",
+      "https://www.astralcodexten.com/p/the-one-comment-all-the-real-effective"
     ],
     "https://www.scottaaronson.com/blog/?feed=rss2": [
       "https://scottaaronson.blog/?p=9615",
@@ -5601,6 +5612,17 @@
     "9103eb5700a09aee176854bee076492bed4287a9",
     "eebbd3ffe7f6aecb6dda5110ebd458a172db84a9",
     "6c1f0f2e1a9f328864c229114d4e4bafd422b509",
-    "273da0f7b3da0eff37aa4ba2de8f7119a6d7b9c8"
+    "273da0f7b3da0eff37aa4ba2de8f7119a6d7b9c8",
+    "bfa13f826f39aab9d9849b36b25e2781930befde",
+    "50d710e8d6220545443a4a3211a7941e61ffa2b7",
+    "f379fd41f077d716f02cfc3a183c24731c420c01",
+    "80893760dc98681a23262b7d181ab1691da48e60",
+    "d799f9ca847d45c49ad4378737101c52406a7e73",
+    "67d5c23eb86d3ef97e272e8ef175fe0b1fe80529",
+    "bf9ab49e673d05d58810a4e297a5b01323753a3b",
+    "efa1c6e572ed25fb781bdd617d441d8ec283be84",
+    "da310f7306ba079a876a382027f89388cb64be7a",
+    "02a5ba8ca113e19ff34b3ceac552155b7e4405d0",
+    "56c023e4a644d550901988cea00e77462bb1c269"
   ]
 }
