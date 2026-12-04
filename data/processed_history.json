@@ -89,7 +89,8 @@
       "https://80000hours.org/career-reviews/national-security",
       "https://80000hours.org/articles/earning-to-give",
       "https://80000hours.org/podcast/episodes/paul-christiano-hinton-lectures",
-      "https://80000hours.org/podcast/episodes/ai-safety-pivot-2027"
+      "https://80000hours.org/podcast/episodes/ai-safety-pivot-2027",
+      "https://80000hours.org/podcast/episodes/california-state-ai-governance-plan"
     ],
     "https://blog.givewell.org/feed/": [
       "https://blog.givewell.org/2026/02/19/podcast-episode-24-testing-new-strategies-to-increase-vaccination-coverage",
@@ -133,7 +134,8 @@
       "https://blog.givewell.org/2026/11/05/bringing-routine-vaccines-closer-to-children-in-the-democratic-republic-of-the-congo-drc",
       "https://blog.givewell.org/2026/11/12/help-us-respond-to-enormous-global-needs-why-were-recommending-the-all-grants-fund",
       "https://blog.givewell.org/2026/11/19/looking-ahead-to-the-next-generation-of-malaria-tools",
-      "https://blog.givewell.org/2026/11/30/3-5-billion-in-new-commitments"
+      "https://blog.givewell.org/2026/11/30/3-5-billion-in-new-commitments",
+      "https://blog.givewell.org/2026/12/03/tracking-the-long-term-effects-of-education-programs"
     ],
     "https://waitbutwhy.com/feed": [
       "https://waitbutwhy.com/2025/11/bhutan.html",
@@ -449,7 +451,8 @@
       "https://seths.blog/2026/11/conflict-might-be-their-goal",
       "https://seths.blog/2026/12/headline-news",
       "https://seths.blog/2026/12/what-does-it-want-2",
-      "https://seths.blog/2026/12/i-know-how-you-did-that"
+      "https://seths.blog/2026/12/i-know-how-you-did-that",
+      "https://seths.blog/2026/12/compared-to-2"
     ],
     "https://fs.blog/feed/": [
       "https://fs.blog/knowledge-project-podcast/outliers-jw-marriott",
@@ -1281,7 +1284,14 @@
       "https://nautil.us/ancient-scorpion-fossil-is-the-oldest-yet-found-in-north-america-1287284",
       "https://nautil.us/the-engineering-marvels-of-the-perfectly-imperfect-eggshell-1287281",
       "https://nautil.us/the-u-s-china-moon-race-has-reached-a-critical-stage-as-beijing-prepares-to-test-its-new-rocket-and-lunar-ship-1287275",
-      "https://nautil.us/photographer-captures-dramatic-shots-of-a-caribou-carrying-a-dead-rival-in-its-antlers-1287270"
+      "https://nautil.us/photographer-captures-dramatic-shots-of-a-caribou-carrying-a-dead-rival-in-its-antlers-1287270",
+      "https://nautil.us/hundreds-of-black-holes-are-revealing-secrets-of-the-universe-1287351",
+      "https://nautil.us/the-best-photos-of-mars-taken-during-the-pathfinder-mission-1287336",
+      "https://nautil.us/gift-these-science-books-this-year-1287323",
+      "https://nautil.us/mathematicians-take-on-the-siege-warfare-strategies-of-alexander-the-great-1287320",
+      "https://nautil.us/can-beginners-mind-help-ai-with-creativity-1287316",
+      "https://nautil.us/the-molecular-secrets-of-the-water-bears-remarkable-resilience-1287313",
+      "https://nautil.us/new-evidence-suggests-exposing-babies-to-nuts-curbs-serious-food-allergies-later-1287309"
     ],
     "https://nav.al/rss": [
       "https://nav.al/in-the-arena",
@@ -5623,6 +5633,16 @@
     "efa1c6e572ed25fb781bdd617d441d8ec283be84",
     "da310f7306ba079a876a382027f89388cb64be7a",
     "02a5ba8ca113e19ff34b3ceac552155b7e4405d0",
-    "56c023e4a644d550901988cea00e77462bb1c269"
+    "56c023e4a644d550901988cea00e77462bb1c269",
+    "7db235b21ee8648c4a360b66e7ef1173fe3a65c4",
+    "34059f7691fa56915a1d998b184b297b5ff58ca1",
+    "21d8124e3468b4828e80ade5ae9687b9ee45b16e",
+    "a7f211c0d055fa7b2c44c3853c780678ff832148",
+    "a10b3240452e669c2a53020e1f28f94ac3c65020",
+    "22837d8fa0178a1a4fe7108f83c4402caa21d4ea",
+    "d809cbfc8bf35b659bd9ca2184dcb7adf46efcf3",
+    "cc433423ca98c811a2d218eb2972e1d1056a9fbe",
+    "fd445cb00e95f58da2be1e86981c1fec610b50a1",
+    "c02b7682fe19ec67c607ffaee6856baf07dff708"
   ]
 }
