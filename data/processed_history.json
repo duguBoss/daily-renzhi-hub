@@ -452,7 +452,8 @@
       "https://seths.blog/2026/12/headline-news",
       "https://seths.blog/2026/12/what-does-it-want-2",
       "https://seths.blog/2026/12/i-know-how-you-did-that",
-      "https://seths.blog/2026/12/compared-to-2"
+      "https://seths.blog/2026/12/compared-to-2",
+      "https://seths.blog/2026/12/infrastructure-precepts"
     ],
     "https://fs.blog/feed/": [
       "https://fs.blog/knowledge-project-podcast/outliers-jw-marriott",
@@ -1291,7 +1292,12 @@
       "https://nautil.us/mathematicians-take-on-the-siege-warfare-strategies-of-alexander-the-great-1287320",
       "https://nautil.us/can-beginners-mind-help-ai-with-creativity-1287316",
       "https://nautil.us/the-molecular-secrets-of-the-water-bears-remarkable-resilience-1287313",
-      "https://nautil.us/new-evidence-suggests-exposing-babies-to-nuts-curbs-serious-food-allergies-later-1287309"
+      "https://nautil.us/new-evidence-suggests-exposing-babies-to-nuts-curbs-serious-food-allergies-later-1287309",
+      "https://nautil.us/chemical-bonds-crucial-for-life-discovered-on-the-asteroid-bennu-1287381",
+      "https://nautil.us/how-artificial-intelligence-got-its-name-1287374",
+      "https://nautil.us/scientists-freeze-a-ship-into-an-ice-floe-to-find-out-how-life-survives-the-polar-night-1287371",
+      "https://nautil.us/super-el-ninos-monstrous-kelvin-waves-roil-the-pacific-in-nasa-satellite-images-1287357",
+      "https://nautil.us/when-smells-cross-language-barriers-1287361"
     ],
     "https://nav.al/rss": [
       "https://nav.al/in-the-arena",
@@ -2396,7 +2402,9 @@
       "https://www.astralcodexten.com/p/book-review-contest-2026-winners",
       "https://www.astralcodexten.com/p/open-thread-462",
       "https://www.astralcodexten.com/p/the-project-of-software-has-always",
-      "https://www.astralcodexten.com/p/the-one-comment-all-the-real-effective"
+      "https://www.astralcodexten.com/p/the-one-comment-all-the-real-effective",
+      "https://www.astralcodexten.com/p/among-the-giants",
+      "https://www.astralcodexten.com/p/real-americans-on-ai"
     ],
     "https://www.scottaaronson.com/blog/?feed=rss2": [
       "https://scottaaronson.blog/?p=9615",
@@ -2594,7 +2602,9 @@
       "https://www.quantamagazine.org/novel-experiments-expand-the-hunt-for-ultralight-dark-matter-20261125",
       "https://www.quantamagazine.org/the-incredible-elegant-dna-repair-system-makes-gene-editing-work-20261123",
       "https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120",
-      "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130"
+      "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130",
+      "https://www.quantamagazine.org/they-should-be-dead-how-snow-insects-survive-freezing-temps-20261204",
+      "https://www.quantamagazine.org/with-a-counterexample-mathematicians-show-that-its-an-unfair-world-20261202"
     ],
     "https://www.worksinprogress.news/feed": [
       "https://www.worksinprogress.news/p/sunscreen-for-the-planet-by-daniele",
@@ -5643,6 +5653,16 @@
     "d809cbfc8bf35b659bd9ca2184dcb7adf46efcf3",
     "cc433423ca98c811a2d218eb2972e1d1056a9fbe",
     "fd445cb00e95f58da2be1e86981c1fec610b50a1",
-    "c02b7682fe19ec67c607ffaee6856baf07dff708"
+    "c02b7682fe19ec67c607ffaee6856baf07dff708",
+    "38a3687e591919ecfe4b22bb79de2cdec4be410e",
+    "92a43bcb059e4ebe68d518044cb453a9444f2797",
+    "90995f283c34cce8e93dec48025381eb50809cd0",
+    "f39748be722e726c3427950e7a86d3fba75da799",
+    "04bab55e1c9e6b6bef6cc2359c9449907ff607b3",
+    "2fe6d5a00ae0a66e49077c0cd6f3bcf20b0bf4d0",
+    "dd10bc0fff472e948f2dc87da77deecf845da7ee",
+    "f8aac81fddde1f08e41f2f71ba13663e91d502b0",
+    "d5bbbae36b823c727826733e7b833cbc6f40c95a",
+    "1a9ba778976f4df179de0a980d320b53fe7d68a1"
   ]
 }
