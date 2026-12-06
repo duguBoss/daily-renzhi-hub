@@ -453,7 +453,8 @@
       "https://seths.blog/2026/12/what-does-it-want-2",
       "https://seths.blog/2026/12/i-know-how-you-did-that",
       "https://seths.blog/2026/12/compared-to-2",
-      "https://seths.blog/2026/12/infrastructure-precepts"
+      "https://seths.blog/2026/12/infrastructure-precepts",
+      "https://seths.blog/2026/12/that-new-car-smell"
     ],
     "https://fs.blog/feed/": [
       "https://fs.blog/knowledge-project-podcast/outliers-jw-marriott",
@@ -1297,7 +1298,9 @@
       "https://nautil.us/how-artificial-intelligence-got-its-name-1287374",
       "https://nautil.us/scientists-freeze-a-ship-into-an-ice-floe-to-find-out-how-life-survives-the-polar-night-1287371",
       "https://nautil.us/super-el-ninos-monstrous-kelvin-waves-roil-the-pacific-in-nasa-satellite-images-1287357",
-      "https://nautil.us/when-smells-cross-language-barriers-1287361"
+      "https://nautil.us/when-smells-cross-language-barriers-1287361",
+      "https://nautil.us/20-years-ago-nasa-announced-strong-evidence-of-water-on-mars-1287391",
+      "https://nautil.us/brains-keep-time-with-thousands-of-cellular-clocks-1287384"
     ],
     "https://nav.al/rss": [
       "https://nav.al/in-the-arena",
@@ -1723,7 +1726,13 @@
       "https://www.themarginalian.org/2026/11/26/donald-hall-the-third-thing",
       "https://www.themarginalian.org/2026/11/25/rachel-hebert-thanks",
       "https://www.themarginalian.org/2026/11/25/robert-penn-warren-democracy-poetry-finding-yourself",
-      "https://www.themarginalian.org/2026/11/24/silence-and-love"
+      "https://www.themarginalian.org/2026/11/24/silence-and-love",
+      "https://www.themarginalian.org/2026/12/04/kindness",
+      "https://www.themarginalian.org/2026/12/03/owls-auditory-map",
+      "https://www.themarginalian.org/2026/12/02/so-you-want-to-change-your-life",
+      "https://www.themarginalian.org/2026/12/01/traversal-blue",
+      "https://www.themarginalian.org/2026/11/30/gravity-and-other-substances",
+      "https://www.themarginalian.org/2026/11/30/and-there-was-light-jacques-lusseyran"
     ],
     "https://www.noemamag.com/feed/": [
       "https://www.noemamag.com/after-the-ai-revolution",
@@ -2404,7 +2413,8 @@
       "https://www.astralcodexten.com/p/the-project-of-software-has-always",
       "https://www.astralcodexten.com/p/the-one-comment-all-the-real-effective",
       "https://www.astralcodexten.com/p/among-the-giants",
-      "https://www.astralcodexten.com/p/real-americans-on-ai"
+      "https://www.astralcodexten.com/p/real-americans-on-ai",
+      "https://www.astralcodexten.com/p/how-could-ai-kill-all-humans"
     ],
     "https://www.scottaaronson.com/blog/?feed=rss2": [
       "https://scottaaronson.blog/?p=9615",
@@ -5663,6 +5673,16 @@
     "dd10bc0fff472e948f2dc87da77deecf845da7ee",
     "f8aac81fddde1f08e41f2f71ba13663e91d502b0",
     "d5bbbae36b823c727826733e7b833cbc6f40c95a",
-    "1a9ba778976f4df179de0a980d320b53fe7d68a1"
+    "1a9ba778976f4df179de0a980d320b53fe7d68a1",
+    "d9b478465a777a075b9536e45b18c51d1ac91212",
+    "3a17051e734237166a12e004f3ae70bf334c2afb",
+    "f1c9d6b97267710e94198a77bb009b828c968834",
+    "ef5923fc122dea92b87c490e7ed4b461a47c45e0",
+    "3e3df5ccbc6ef982454a5d70dc56734470f7af13",
+    "a54cc2f3ca7d82d35e312395775b6cddf48159aa",
+    "cb138356a47dd6b739ccd93d8424c3fab11812e9",
+    "f0b6d01efde0ff80d1861775c5d3ddc5cceb9150",
+    "22ab649b092d8741bf6d0d663e6ddebfaaed05fe",
+    "e132774a16be038b0b74723ca9959098c2b388c1"
   ]
 }
