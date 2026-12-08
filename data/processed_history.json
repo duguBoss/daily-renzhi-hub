@@ -90,7 +90,9 @@
       "https://80000hours.org/articles/earning-to-give",
       "https://80000hours.org/podcast/episodes/paul-christiano-hinton-lectures",
       "https://80000hours.org/podcast/episodes/ai-safety-pivot-2027",
-      "https://80000hours.org/podcast/episodes/california-state-ai-governance-plan"
+      "https://80000hours.org/podcast/episodes/california-state-ai-governance-plan",
+      "https://80000hours.org/videos/rotblat",
+      "https://80000hours.org/podcast/episodes/daria-levin-ai-anxiety-trauma-grief"
     ],
     "https://blog.givewell.org/feed/": [
       "https://blog.givewell.org/2026/02/19/podcast-episode-24-testing-new-strategies-to-increase-vaccination-coverage",
@@ -135,7 +137,8 @@
       "https://blog.givewell.org/2026/11/12/help-us-respond-to-enormous-global-needs-why-were-recommending-the-all-grants-fund",
       "https://blog.givewell.org/2026/11/19/looking-ahead-to-the-next-generation-of-malaria-tools",
       "https://blog.givewell.org/2026/11/30/3-5-billion-in-new-commitments",
-      "https://blog.givewell.org/2026/12/03/tracking-the-long-term-effects-of-education-programs"
+      "https://blog.givewell.org/2026/12/03/tracking-the-long-term-effects-of-education-programs",
+      "https://blog.givewell.org/2026/12/07/november-2026-updates"
     ],
     "https://waitbutwhy.com/feed": [
       "https://waitbutwhy.com/2025/11/bhutan.html",
@@ -455,7 +458,8 @@
       "https://seths.blog/2026/12/compared-to-2",
       "https://seths.blog/2026/12/infrastructure-precepts",
       "https://seths.blog/2026/12/that-new-car-smell",
-      "https://seths.blog/2026/12/the-way-we-talk-about-invisible-systems"
+      "https://seths.blog/2026/12/the-way-we-talk-about-invisible-systems",
+      "https://seths.blog/2026/12/youre-making-a-big-mistake"
     ],
     "https://fs.blog/feed/": [
       "https://fs.blog/knowledge-project-podcast/outliers-jw-marriott",
@@ -1307,7 +1311,14 @@
       "https://nautil.us/archeologists-may-have-discovered-the-earliest-evidence-of-incense-burning-1287416",
       "https://nautil.us/how-warmer-weather-sparks-more-bear-conflicts-1287413",
       "https://nautil.us/dog-faced-bat-species-hiding-in-plain-sight-1287410",
-      "https://nautil.us/scientists-find-hidden-traces-of-an-ancient-mountain-range-bigger-than-anything-on-earth-today-1287403"
+      "https://nautil.us/scientists-find-hidden-traces-of-an-ancient-mountain-range-bigger-than-anything-on-earth-today-1287403",
+      "https://nautil.us/rocks-remember-their-stress-and-it-makes-them-more-resilient-1287459",
+      "https://nautil.us/how-pigeons-warn-each-other-of-danger-with-just-a-glance-1287440",
+      "https://nautil.us/the-first-images-from-the-nancy-grace-roman-space-telescope-have-arrived-and-theyre-incredible-1287464",
+      "https://nautil.us/everyone-is-a-suspect-in-the-age-of-ai-private-eyes-1287450",
+      "https://nautil.us/witness-the-wonder-of-the-first-gelatinous-semi-transparent-glass-salp-to-live-exclusively-in-the-deep-sea-1287436",
+      "https://nautil.us/researchers-crack-the-code-of-a-brass-padlock-from-400-year-old-shipwreck-1287433",
+      "https://nautil.us/did-galileo-secretly-invent-a-four-lens-telescope-1287427"
     ],
     "https://nav.al/rss": [
       "https://nav.al/in-the-arena",
@@ -5703,6 +5714,17 @@
     "92342da961df85e4002cc56bb1140eaa589a91b8",
     "0373ee3d1f818889257a07f16e42ae0c4d1e3200",
     "5a365b094b7d679c73b7e8d11fb3f104d11eee23",
-    "fdb7ca68b2e58b6b8d215fe787bea7c4ca256277"
+    "fdb7ca68b2e58b6b8d215fe787bea7c4ca256277",
+    "60f4e1b9c743687211464985ebb3fd949bc5d660",
+    "e31cf111a89dcdb6344302370ad01e84d4ac7eb1",
+    "902d95ddffa9ae21cf8e1afb2c13f2c4ac22fe2e",
+    "13d50ba6e760a34d3d26181fccc3c16ba7bab918",
+    "5c4540cb4fd3d492a43d33c61591fee38e72329c",
+    "327f57f4bf91e8a88434215d10546bdf007a430e",
+    "b56cdc7c92979a98a0f708dae5f06a94ba482188",
+    "9f801cf51f89aa81a627e75e269d18e5fda7adb4",
+    "89b395981e347604d117d2deb84f62f74e3782b7",
+    "7025e790179797b34255ed5d2951bbe337eeb27d",
+    "7ca7431bdd002398bfad44f47736613f6e61111e"
   ]
 }
