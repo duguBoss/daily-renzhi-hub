@@ -460,7 +460,9 @@
       "https://seths.blog/2026/12/that-new-car-smell",
       "https://seths.blog/2026/12/the-way-we-talk-about-invisible-systems",
       "https://seths.blog/2026/12/youre-making-a-big-mistake",
-      "https://seths.blog/2026/12/sharing-the-trough"
+      "https://seths.blog/2026/12/sharing-the-trough",
+      "https://seths.blog/2026/12/voice-and-the-uncanny-valley",
+      "https://seths.blog/2026/12/sticky-and-contagious"
     ],
     "https://fs.blog/feed/": [
       "https://fs.blog/knowledge-project-podcast/outliers-jw-marriott",
@@ -1327,7 +1329,14 @@
       "https://nautil.us/puffy-moons-and-flaring-planets-strange-things-are-afoot-in-the-orion-nebula-1287481",
       "https://nautil.us/volcanism-occurs-deeper-in-the-ocean-than-we-thought-possible-1287489",
       "https://nautil.us/physicist-squeeze-largest-object-yet-into-a-quantum-state-1287475",
-      "https://nautil.us/the-science-of-selective-light-how-great-sunglasses-do-more-than-darken-your-vision-1286995"
+      "https://nautil.us/the-science-of-selective-light-how-great-sunglasses-do-more-than-darken-your-vision-1286995",
+      "https://nautil.us/how-humpback-whale-fins-act-like-radiators-1287504",
+      "https://nautil.us/the-genetic-secrets-of-the-immortal-jellyfish-1287532",
+      "https://nautil.us/what-happens-in-your-brain-when-you-make-a-budget-1287529",
+      "https://nautil.us/drinking-beer-and-sharing-your-bed-may-attract-more-mosquitoes-1287525",
+      "https://nautil.us/check-out-this-3d-map-of-the-brains-subcortex-that-you-can-explore-yourself-1287521",
+      "https://nautil.us/its-surprisingly-easy-for-viruses-to-travel-from-your-bathroom-to-the-rest-of-the-house-1287518",
+      "https://nautil.us/why-you-can-stop-putting-noses-in-your-emoticons-1287514"
     ],
     "https://nav.al/rss": [
       "https://nav.al/in-the-arena",
@@ -2444,7 +2453,8 @@
       "https://www.astralcodexten.com/p/real-americans-on-ai",
       "https://www.astralcodexten.com/p/how-could-ai-kill-all-humans",
       "https://www.astralcodexten.com/p/open-thread-463",
-      "https://www.astralcodexten.com/p/three-experiences-i-didnt-learn-anything"
+      "https://www.astralcodexten.com/p/three-experiences-i-didnt-learn-anything",
+      "https://www.astralcodexten.com/p/the-paradoxes-of-utilitarianism-arent"
     ],
     "https://www.scottaaronson.com/blog/?feed=rss2": [
       "https://scottaaronson.blog/?p=9615",
@@ -5745,6 +5755,16 @@
     "aa91eecc1c77b371d0c2862bb32f7775f69ce470",
     "8670f240111ff2005afb8bde85804f2a981ca8e7",
     "a2baedbd74b76a5aa27e040d36cf4d6e99f7b2e0",
-    "e0682406153fd9768016dc83e83be60f78445747"
+    "e0682406153fd9768016dc83e83be60f78445747",
+    "23007ffc60b4456fb49d8a604c1eea71dd7c1bed",
+    "c12369fa98be935fdea34b51ef36e712a65bd3aa",
+    "617d46d0a3f797df8483b1a2db353342f5fe39fd",
+    "1c75c860bb1f2ad788368e633556a2fad14212ed",
+    "5cf9c4685976b4ec313756ebedd706d4b1f025e2",
+    "77700fd46424136cebde41b7755cca651e6c2082",
+    "a55bbe30aa20b12a085717d948d42b2e92cc746e",
+    "eff94889ed1153b45edd460efa3adb77ab5a305c",
+    "673959bd35a66e611907d805b2de105d93c8106b",
+    "76656eaa39ae02dbcf8e799ba9feebef1621de0a"
   ]
 }
