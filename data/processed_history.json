@@ -470,7 +470,8 @@
       "https://seths.blog/2026/12/architecting-the-hole",
       "https://seths.blog/2026/12/the-selector-myth",
       "https://seths.blog/2026/12/whats-the-interface",
-      "https://seths.blog/2026/12/the-leverage-ladder"
+      "https://seths.blog/2026/12/the-leverage-ladder",
+      "https://seths.blog/2026/12/ugly-fonts"
     ],
     "https://fs.blog/feed/": [
       "https://fs.blog/knowledge-project-podcast/outliers-jw-marriott",
@@ -506,7 +507,8 @@
       "https://fs.blog/knowledge-project-podcast/jon-mcneill",
       "https://fs.blog/knowledge-project-podcast/bing-gordon",
       "https://fs.blog/knowledge-project-podcast/outliers-david-ogilvy",
-      "https://fs.blog/knowledge-project-podcast/ron-johnson"
+      "https://fs.blog/knowledge-project-podcast/ron-johnson",
+      "https://fs.blog/knowledge-project-podcast/2026-year-in-review"
     ],
     "https://nautil.us/feed": [
       "https://nautil.us/baby-boomers-are-a-transition-generation-in-our-longevity-crisis-1278749",
@@ -1366,7 +1368,10 @@
       "https://nautil.us/eighteen-approachable-enjoyable-books-about-mathematicians-1287650",
       "https://nautil.us/how-bats-see-around-corners-1287647",
       "https://nautil.us/seasonal-eating-may-have-given-our-prehistoric-ancestors-an-evolutionary-edge-1287644",
-      "https://nautil.us/can-this-medicinal-plant-find-salvation-in-greenland-1287641"
+      "https://nautil.us/can-this-medicinal-plant-find-salvation-in-greenland-1287641",
+      "https://nautil.us/what-was-the-star-of-bethlehem-1287696",
+      "https://nautil.us/ghosts-tried-to-murder-me-1287693",
+      "https://nautil.us/the-gaia-telescope-has-produced-a-two-billion-star-map-of-the-milky-way-1287688"
     ],
     "https://nav.al/rss": [
       "https://nav.al/in-the-arena",
@@ -1808,7 +1813,9 @@
       "https://www.themarginalian.org/2026/12/12/cosmic-consciousness-maurice-bucke",
       "https://www.themarginalian.org/2026/12/09/laura-riding-four-unposted-letters-to-catherine",
       "https://www.themarginalian.org/2026/12/14/jack-kerouac-belief-and-technique-for-modern-prose",
-      "https://www.themarginalian.org/2026/12/14/marie-howe-the-maples"
+      "https://www.themarginalian.org/2026/12/14/marie-howe-the-maples",
+      "https://www.themarginalian.org/2026/12/16/wood",
+      "https://www.themarginalian.org/2026/12/16/how-love-comes-to-you"
     ],
     "https://www.noemamag.com/feed/": [
       "https://www.noemamag.com/after-the-ai-revolution",
@@ -2502,7 +2509,9 @@
       "https://www.astralcodexten.com/p/questionable-metaphors",
       "https://www.astralcodexten.com/p/paradoxes-of-prescriptivism",
       "https://www.astralcodexten.com/p/testing-the-multiple-stage-fallacy",
-      "https://www.astralcodexten.com/p/open-thread-464"
+      "https://www.astralcodexten.com/p/open-thread-464",
+      "https://www.astralcodexten.com/p/supplements-ive-stuck-with",
+      "https://www.astralcodexten.com/p/why-catholic-conversions-in-tech"
     ],
     "https://www.scottaaronson.com/blog/?feed=rss2": [
       "https://scottaaronson.blog/?p=9615",
@@ -2706,7 +2715,8 @@
       "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207",
       "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211",
       "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209",
-      "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214"
+      "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214",
+      "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216"
     ],
     "https://www.worksinprogress.news/feed": [
       "https://www.worksinprogress.news/p/sunscreen-for-the-planet-by-daniele",
@@ -5867,6 +5877,16 @@
     "36201d2de45528e1ad7873f9ed5e1d308c5aefcf",
     "6d886598d8904d4b34b78eb82e4ce30497e26deb",
     "484eb36b4fe6ded4f8bc7baec1de095b0ca9df5e",
-    "439224d99a770c91bfb0703c012afa303ea1da93"
+    "439224d99a770c91bfb0703c012afa303ea1da93",
+    "e65bd88c437617a55dfa1d783086e48ce6aceae0",
+    "f8d53fff92426dcb26329cf316729b98671ef496",
+    "63e3be85611753f5c0b5ab6cecee7881ccbdfbe3",
+    "1bb4174633d1bca62c9601e80dd3e4f05fc99acb",
+    "9aca04b14af7bd0a65caffc77f8d2954a9f321d1",
+    "21d3bba138f1bbc00592fa9c879e2448ff9ba481",
+    "c637c3845cb60d5f9f91a2dc290cbfeea481eaa3",
+    "06a33dac6566097f52bd2247a6744decd7eb66df",
+    "4ccc8186e201975370c9a42ab6da16a8596c9516",
+    "7ac09bc03c82981c4bd5749606ee87a95f1b4675"
   ]
 }
