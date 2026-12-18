@@ -93,7 +93,9 @@
       "https://80000hours.org/podcast/episodes/california-state-ai-governance-plan",
       "https://80000hours.org/videos/rotblat",
       "https://80000hours.org/podcast/episodes/daria-levin-ai-anxiety-trauma-grief",
-      "https://80000hours.org/career-reviews/china-related-ai-safety-governance"
+      "https://80000hours.org/career-reviews/china-related-ai-safety-governance",
+      "https://80000hours.org/2026/12/expression-of-interest-distribution-video-team",
+      "https://80000hours.org/podcast/episodes/verify-ai-slowdown-vcad"
     ],
     "https://blog.givewell.org/feed/": [
       "https://blog.givewell.org/2026/02/19/podcast-episode-24-testing-new-strategies-to-increase-vaccination-coverage",
@@ -140,7 +142,8 @@
       "https://blog.givewell.org/2026/11/30/3-5-billion-in-new-commitments",
       "https://blog.givewell.org/2026/12/03/tracking-the-long-term-effects-of-education-programs",
       "https://blog.givewell.org/2026/12/07/november-2026-updates",
-      "https://blog.givewell.org/2026/12/15/staff-members-personal-donations-for-giving-season-2026"
+      "https://blog.givewell.org/2026/12/15/staff-members-personal-donations-for-giving-season-2026",
+      "https://blog.givewell.org/2026/12/17/our-researchers-reflect-on-a-year-of-grantmaking"
     ],
     "https://waitbutwhy.com/feed": [
       "https://waitbutwhy.com/2025/11/bhutan.html",
@@ -471,7 +474,8 @@
       "https://seths.blog/2026/12/the-selector-myth",
       "https://seths.blog/2026/12/whats-the-interface",
       "https://seths.blog/2026/12/the-leverage-ladder",
-      "https://seths.blog/2026/12/ugly-fonts"
+      "https://seths.blog/2026/12/ugly-fonts",
+      "https://seths.blog/2026/12/information-density-2"
     ],
     "https://fs.blog/feed/": [
       "https://fs.blog/knowledge-project-podcast/outliers-jw-marriott",
@@ -1371,7 +1375,14 @@
       "https://nautil.us/can-this-medicinal-plant-find-salvation-in-greenland-1287641",
       "https://nautil.us/what-was-the-star-of-bethlehem-1287696",
       "https://nautil.us/ghosts-tried-to-murder-me-1287693",
-      "https://nautil.us/the-gaia-telescope-has-produced-a-two-billion-star-map-of-the-milky-way-1287688"
+      "https://nautil.us/the-gaia-telescope-has-produced-a-two-billion-star-map-of-the-milky-way-1287688",
+      "https://nautil.us/whats-the-importance-of-panda-pee-1287731",
+      "https://nautil.us/why-baseball-umpires-blow-calls-1287721",
+      "https://nautil.us/are-heavy-metal-drummers-really-at-a-greater-risk-of-untimely-death-1287718",
+      "https://nautil.us/will-glp-1s-help-reduce-emissions-1287715",
+      "https://nautil.us/stone-tools-point-to-stalled-human-migration-out-of-africa-1287708",
+      "https://nautil.us/weve-never-seen-a-galaxy-as-chemically-pristine-as-this-one-before-1287703",
+      "https://nautil.us/meet-the-pit-bull-of-raptors-1287700"
     ],
     "https://nav.al/rss": [
       "https://nav.al/in-the-arena",
@@ -5887,6 +5898,17 @@
     "c637c3845cb60d5f9f91a2dc290cbfeea481eaa3",
     "06a33dac6566097f52bd2247a6744decd7eb66df",
     "4ccc8186e201975370c9a42ab6da16a8596c9516",
-    "7ac09bc03c82981c4bd5749606ee87a95f1b4675"
+    "7ac09bc03c82981c4bd5749606ee87a95f1b4675",
+    "612a66ebef9c94f8eecc7756b31f208f50071c7e",
+    "83f90c608e8e1e4c547e4b842cec2d51c284534c",
+    "f62af2a8b29cc5433fc67116ea99e9fdf8dab678",
+    "3f7179f47c7c75109303bafc9a72891bc7b030e7",
+    "0f26cba4c03a41e84085b747e59c8928e6c0920d",
+    "979efd3477f641c745f87acf542a84bba4597b91",
+    "97cf93fa2b331ba7eb7e3a9daee6f459bf2438fb",
+    "85e53bde387dc83476ca39ff1bc9fb19aec6b53a",
+    "477bb79b33c9f4998e5921e2f6714ed63208c769",
+    "64c29fcfa94223889b513d3d186d66689937b549",
+    "ac2233c77f24492d5cfd20daeea0d246bbe76feb"
   ]
 }
