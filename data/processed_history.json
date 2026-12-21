@@ -95,7 +95,8 @@
       "https://80000hours.org/podcast/episodes/daria-levin-ai-anxiety-trauma-grief",
       "https://80000hours.org/career-reviews/china-related-ai-safety-governance",
       "https://80000hours.org/2026/12/expression-of-interest-distribution-video-team",
-      "https://80000hours.org/podcast/episodes/verify-ai-slowdown-vcad"
+      "https://80000hours.org/podcast/episodes/verify-ai-slowdown-vcad",
+      "https://80000hours.org/podcast/episodes/nick-beckstead-california-ai-regulation"
     ],
     "https://blog.givewell.org/feed/": [
       "https://blog.givewell.org/2026/02/19/podcast-episode-24-testing-new-strategies-to-increase-vaccination-coverage",
@@ -476,7 +477,9 @@
       "https://seths.blog/2026/12/the-leverage-ladder",
       "https://seths.blog/2026/12/ugly-fonts",
       "https://seths.blog/2026/12/information-density-2",
-      "https://seths.blog/2026/12/your-greatest-teacher"
+      "https://seths.blog/2026/12/your-greatest-teacher",
+      "https://seths.blog/2026/12/inarticulate-pushback",
+      "https://seths.blog/2026/12/and-all-the-things-that-come-with-it"
     ],
     "https://fs.blog/feed/": [
       "https://fs.blog/knowledge-project-podcast/outliers-jw-marriott",
@@ -1386,7 +1389,12 @@
       "https://nautil.us/meet-the-pit-bull-of-raptors-1287700",
       "https://nautil.us/a-woman-buried-in-france-23000-years-ago-carried-siberian-dna-1287749",
       "https://nautil.us/this-instinct-may-drive-humans-love-for-trees-1287746",
-      "https://nautil.us/scientists-may-have-solved-a-150-year-old-mystery-about-thirst-1287743"
+      "https://nautil.us/scientists-may-have-solved-a-150-year-old-mystery-about-thirst-1287743",
+      "https://nautil.us/the-three-kinds-of-relationships-people-have-with-their-smartwatches-1287783",
+      "https://nautil.us/a-radical-twist-on-gaia-fifty-years-later-1287779",
+      "https://nautil.us/in-car-font-choice-can-affect-response-time-1287774",
+      "https://nautil.us/self-driving-labs-will-revolutionize-how-new-materials-are-discovered-1287766",
+      "https://nautil.us/could-environmental-dna-in-air-in-dust-help-identify-those-who-were-at-crime-scenes-1287759"
     ],
     "https://nav.al/rss": [
       "https://nav.al/in-the-arena",
@@ -2531,7 +2539,8 @@
       "https://www.astralcodexten.com/p/supplements-ive-stuck-with",
       "https://www.astralcodexten.com/p/why-catholic-conversions-in-tech",
       "https://www.astralcodexten.com/p/acx-survey-results-2026",
-      "https://www.astralcodexten.com/p/load-bearing"
+      "https://www.astralcodexten.com/p/load-bearing",
+      "https://www.astralcodexten.com/p/open-thread-465"
     ],
     "https://www.scottaaronson.com/blog/?feed=rss2": [
       "https://scottaaronson.blog/?p=9615",
@@ -2737,7 +2746,8 @@
       "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209",
       "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214",
       "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216",
-      "https://www.quantamagazine.org/why-does-nature-rhyme-20261218"
+      "https://www.quantamagazine.org/why-does-nature-rhyme-20261218",
+      "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221"
     ],
     "https://www.worksinprogress.news/feed": [
       "https://www.worksinprogress.news/p/sunscreen-for-the-planet-by-daniele",
@@ -5929,6 +5939,16 @@
     "85b03e10011cba2ddbe34123afea803d430d8896",
     "c0c91fcacaa28651378c4873cc539b321fe57372",
     "3ce17456d5f415d15df42c7131584870516f46d8",
-    "5e81cf2260df9ceb75cd01c15b0fac3b136b5049"
+    "5e81cf2260df9ceb75cd01c15b0fac3b136b5049",
+    "f54a95dfb26afa6bda94e469a40024ffaf474c55",
+    "2b4da16917e39a31ebcb9bdd81f4b813d750286c",
+    "ecf45918022b73e9c6bb3586132de516259fead6",
+    "e07e9612a849d9a13a2164dcbc256aeeb587f881",
+    "0bfcc978ef3d3d46cca12e3e4359b087ed335d74",
+    "be0c2b09438ebb5efe82986791d8c77b399f3007",
+    "1c59607ad20d5407d52e4691f62c4a71b2575f56",
+    "0122ebe7bec8d750d4ca3ec588b2265ee848047d",
+    "4bf9bbe52c63d817ba3644b7a51910baecd67353",
+    "942643233c7c663da97e4e0023e9d7934103bad1"
   ]
 }
