@@ -144,7 +144,8 @@
       "https://blog.givewell.org/2026/12/03/tracking-the-long-term-effects-of-education-programs",
       "https://blog.givewell.org/2026/12/07/november-2026-updates",
       "https://blog.givewell.org/2026/12/15/staff-members-personal-donations-for-giving-season-2026",
-      "https://blog.givewell.org/2026/12/17/our-researchers-reflect-on-a-year-of-grantmaking"
+      "https://blog.givewell.org/2026/12/17/our-researchers-reflect-on-a-year-of-grantmaking",
+      "https://blog.givewell.org/2026/12/22/december-2026-updates"
     ],
     "https://waitbutwhy.com/feed": [
       "https://waitbutwhy.com/2025/11/bhutan.html",
@@ -480,7 +481,8 @@
       "https://seths.blog/2026/12/your-greatest-teacher",
       "https://seths.blog/2026/12/inarticulate-pushback",
       "https://seths.blog/2026/12/and-all-the-things-that-come-with-it",
-      "https://seths.blog/2026/12/when-it-breaks"
+      "https://seths.blog/2026/12/when-it-breaks",
+      "https://seths.blog/2026/12/moving-up-the-hierarchy"
     ],
     "https://fs.blog/feed/": [
       "https://fs.blog/knowledge-project-podcast/outliers-jw-marriott",
@@ -1397,7 +1399,13 @@
       "https://nautil.us/self-driving-labs-will-revolutionize-how-new-materials-are-discovered-1287766",
       "https://nautil.us/could-environmental-dna-in-air-in-dust-help-identify-those-who-were-at-crime-scenes-1287759",
       "https://nautil.us/nasa-has-discovered-some-strange-new-structures-at-the-edges-of-our-solar-system-1287816",
-      "https://nautil.us/measles-misinformation-through-the-ages-1287787"
+      "https://nautil.us/measles-misinformation-through-the-ages-1287787",
+      "https://nautil.us/the-ancient-genetics-of-the-real-life-dune-sandworms-1287837",
+      "https://nautil.us/the-best-images-from-the-james-webb-space-telescope-1287840",
+      "https://nautil.us/the-colorful-science-behind-a-peacocks-shimmer-1287829",
+      "https://nautil.us/the-milky-ways-last-galactic-collision-let-loose-a-stellar-firework-1287833",
+      "https://nautil.us/unlocking-the-secrets-of-the-smallest-grains-of-sand-1287824",
+      "https://nautil.us/99-million-year-old-hairy-snail-found-trapped-in-amber-1287809"
     ],
     "https://nav.al/rss": [
       "https://nav.al/in-the-arena",
@@ -2550,7 +2558,8 @@
       "https://www.astralcodexten.com/p/why-catholic-conversions-in-tech",
       "https://www.astralcodexten.com/p/acx-survey-results-2026",
       "https://www.astralcodexten.com/p/load-bearing",
-      "https://www.astralcodexten.com/p/open-thread-465"
+      "https://www.astralcodexten.com/p/open-thread-465",
+      "https://www.astralcodexten.com/p/the-terrible-two"
     ],
     "https://www.scottaaronson.com/blog/?feed=rss2": [
       "https://scottaaronson.blog/?p=9615",
@@ -2757,7 +2766,8 @@
       "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214",
       "https://www.quantamagazine.org/these-asteroids-are-spinning-so-fast-they-should-self-destruct-why-dont-they-20261216",
       "https://www.quantamagazine.org/why-does-nature-rhyme-20261218",
-      "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221"
+      "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221",
+      "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223"
     ],
     "https://www.worksinprogress.news/feed": [
       "https://www.worksinprogress.news/p/sunscreen-for-the-planet-by-daniele",
@@ -5969,6 +5979,16 @@
     "b241ae3c8bdefe3a0d6d99ba3ce626a4db9b781b",
     "d88421fc75f5062173d06171ac3ac3ddd834217b",
     "3cc33b04d7ff059f239f70f91ca8387bcda62288",
-    "3678d17c9a64c5e6a996b2de3f486f1e2f52ff44"
+    "3678d17c9a64c5e6a996b2de3f486f1e2f52ff44",
+    "cb1b4da063e442913a24973b3d2f74aacd5e9c2d",
+    "b4c59f4dc00f3a24d9535a3f67938c43ff38b87e",
+    "ad1f32075b17f9ffe5d96eebb7a5c6bc33aeab28",
+    "22ae6b02fb8b30b3b8851925da484111753413cd",
+    "5132d25581d07b7a4f1b2a75990fd8e6fed295c3",
+    "43f1cd8b10e4ffc47270d6f8eeea8a3718fa992f",
+    "8f23f1698ddb64e30e798db996a086d7aeb9d088",
+    "eddf6c064af673f0c1c96249fbc89fd9c01b020a",
+    "3e28928866d0f486e8b6cd4833f306c9d725d849",
+    "5362ca9666a01341d4623b254ba99278858ebd3b"
   ]
 }
