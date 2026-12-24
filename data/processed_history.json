@@ -96,7 +96,8 @@
       "https://80000hours.org/career-reviews/china-related-ai-safety-governance",
       "https://80000hours.org/2026/12/expression-of-interest-distribution-video-team",
       "https://80000hours.org/podcast/episodes/verify-ai-slowdown-vcad",
-      "https://80000hours.org/podcast/episodes/nick-beckstead-california-ai-regulation"
+      "https://80000hours.org/podcast/episodes/nick-beckstead-california-ai-regulation",
+      "https://80000hours.org/podcast/episodes/ai-insiders-under-oath"
     ],
     "https://blog.givewell.org/feed/": [
       "https://blog.givewell.org/2026/02/19/podcast-episode-24-testing-new-strategies-to-increase-vaccination-coverage",
@@ -482,7 +483,8 @@
       "https://seths.blog/2026/12/inarticulate-pushback",
       "https://seths.blog/2026/12/and-all-the-things-that-come-with-it",
       "https://seths.blog/2026/12/when-it-breaks",
-      "https://seths.blog/2026/12/moving-up-the-hierarchy"
+      "https://seths.blog/2026/12/moving-up-the-hierarchy",
+      "https://seths.blog/2026/12/the-krillion-pitfall"
     ],
     "https://fs.blog/feed/": [
       "https://fs.blog/knowledge-project-podcast/outliers-jw-marriott",
@@ -1405,7 +1407,10 @@
       "https://nautil.us/the-colorful-science-behind-a-peacocks-shimmer-1287829",
       "https://nautil.us/the-milky-ways-last-galactic-collision-let-loose-a-stellar-firework-1287833",
       "https://nautil.us/unlocking-the-secrets-of-the-smallest-grains-of-sand-1287824",
-      "https://nautil.us/99-million-year-old-hairy-snail-found-trapped-in-amber-1287809"
+      "https://nautil.us/99-million-year-old-hairy-snail-found-trapped-in-amber-1287809",
+      "https://nautil.us/this-massive-triceratops-could-have-held-its-own-against-the-fearsome-tyrannosaurus-rex-1287883",
+      "https://nautil.us/can-monitoring-sweating-help-fine-tune-anesthesia-1287880",
+      "https://nautil.us/el-nino-only-drove-part-of-2026s-extraordinary-heat-and-storms-1287864"
     ],
     "https://nav.al/rss": [
       "https://nav.al/in-the-arena",
@@ -1859,7 +1864,10 @@
       "https://www.themarginalian.org/2026/12/20/i-work-like-a-gardener-joan-miro",
       "https://www.themarginalian.org/2026/12/19/the-weather-keeper",
       "https://www.themarginalian.org/2026/12/19/roots",
-      "https://www.themarginalian.org/2026/12/19/sprezzatura"
+      "https://www.themarginalian.org/2026/12/19/sprezzatura",
+      "https://www.themarginalian.org/2026/12/23/love-enchantment",
+      "https://www.themarginalian.org/2026/12/22/zen-archery",
+      "https://www.themarginalian.org/2026/12/22/astronaut-aurora-despair"
     ],
     "https://www.noemamag.com/feed/": [
       "https://www.noemamag.com/after-the-ai-revolution",
@@ -1970,7 +1978,8 @@
       "https://www.noemamag.com/noemas-top-10-reads-of-2026",
       "https://www.noemamag.com/the-2026-berggruen-philosophy-prize-goes-to-thomas-nagel",
       "https://www.noemamag.com/intellectual-debt-after-generative-ai",
-      "https://www.noemamag.com/a-wikipedia-of-alternative-facts"
+      "https://www.noemamag.com/a-wikipedia-of-alternative-facts",
+      "https://www.noemamag.com/the-end-of-empathy"
     ],
     "https://dynomight.net/feed.xml": [
       "https://dynomight.net/chicken",
@@ -2559,7 +2568,8 @@
       "https://www.astralcodexten.com/p/acx-survey-results-2026",
       "https://www.astralcodexten.com/p/load-bearing",
       "https://www.astralcodexten.com/p/open-thread-465",
-      "https://www.astralcodexten.com/p/the-terrible-two"
+      "https://www.astralcodexten.com/p/the-terrible-two",
+      "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness"
     ],
     "https://www.scottaaronson.com/blog/?feed=rss2": [
       "https://scottaaronson.blog/?p=9615",
@@ -5989,6 +5999,16 @@
     "8f23f1698ddb64e30e798db996a086d7aeb9d088",
     "eddf6c064af673f0c1c96249fbc89fd9c01b020a",
     "3e28928866d0f486e8b6cd4833f306c9d725d849",
-    "5362ca9666a01341d4623b254ba99278858ebd3b"
+    "5362ca9666a01341d4623b254ba99278858ebd3b",
+    "24114b23e53631a7a5fd7c753ad8f9ca446ce2ae",
+    "d79bf2961738c236daa2ae20c2fb18ee3ef15cb1",
+    "b377e47d3453c08c86fbed7a2d21105560b11319",
+    "ad5760189f3f3cd002f36a58a785c5c39e154967",
+    "af7820cf8795a4ba79b3044e00cb3a933a7b4176",
+    "63f259c625bd5cfa10b6b0a187324ccd5ead6916",
+    "4f65eab090813ce25b42e0e92dac9e4128ae7585",
+    "c1221caa56223f5b9e7044a11a7483e9da9e13ac",
+    "a17c9ce5eb1661b16612b1877ce50401d57ee1a4",
+    "76f13d910779dac1a7a83143a3dbfc8600a9531b"
   ]
 }
