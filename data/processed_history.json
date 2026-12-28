@@ -487,7 +487,8 @@
       "https://seths.blog/2026/12/the-krillion-pitfall",
       "https://seths.blog/2026/12/better-is-possible",
       "https://seths.blog/2026/12/almanak",
-      "https://seths.blog/2026/12/no-secret-code"
+      "https://seths.blog/2026/12/no-secret-code",
+      "https://seths.blog/2026/12/would-you-rather"
     ],
     "https://fs.blog/feed/": [
       "https://fs.blog/knowledge-project-podcast/outliers-jw-marriott",
@@ -1421,7 +1422,8 @@
       "https://nautil.us/these-are-the-best-nature-photos-of-2026-1287892",
       "https://nautil.us/750-year-old-key-lime-found-in-ancient-cave-1287874",
       "https://nautil.us/check-out-the-worlds-largest-telescope-dome-perform-its-first-ever-half-turn-1287912",
-      "https://nautil.us/diplocaulus-the-boomerang-headed-amphibian-wasnt-an-ancient-predator-after-all-1287934"
+      "https://nautil.us/diplocaulus-the-boomerang-headed-amphibian-wasnt-an-ancient-predator-after-all-1287934",
+      "https://nautil.us/is-it-possible-to-slow-or-reverse-aging-when-it-comes-to-your-heart-the-answer-is-yes-1287939"
     ],
     "https://nav.al/rss": [
       "https://nav.al/in-the-arena",
@@ -2619,7 +2621,10 @@
       "https://scottaaronson.blog/?p=9940",
       "https://scottaaronson.blog/?p=9949",
       "https://scottaaronson.blog/?p=10020",
-      "https://scottaaronson.blog/?p=10014"
+      "https://scottaaronson.blog/?p=10014",
+      "https://scottaaronson.blog/?p=10496",
+      "https://scottaaronson.blog/?p=10506",
+      "https://scottaaronson.blog/?p=10494"
     ],
     "https://www.lesswrong.com/feed.xml?view=curated-rss": [
       "https://www.lesswrong.com/posts/KWdtL8iyCCiYud9mw/persona-parasitology",
@@ -2667,7 +2672,13 @@
       "https://www.lesswrong.com/posts/bGoo3NWzMAzsLQceJ/drone-wmds-don-t-need-any-new-technology",
       "https://www.lesswrong.com/posts/9PiLfo6iQbbDWFHv7/some-memories-of-early-anthropic",
       "https://www.lesswrong.com/posts/4rhgwcagJwQGnEhhq/elasticity-of-substitution-an-extremely-underrated-concept",
-      "https://www.lesswrong.com/posts/HEDCE4bbWJymkg4yv/are-alibaba-s-b300s-in-china"
+      "https://www.lesswrong.com/posts/HEDCE4bbWJymkg4yv/are-alibaba-s-b300s-in-china",
+      "https://www.lesswrong.com/posts/tquxZw73BZifo8sy7/probably-set-up-security-keys",
+      "https://www.lesswrong.com/posts/7SxFBD5jrQMsC7bk7/distributed-ai-training-is-less-scary-than-i-thought",
+      "https://www.lesswrong.com/posts/HdDzazyjGtw9u6nrt/the-seven-virtues-of-informing",
+      "https://www.lesswrong.com/posts/drteSvhc4fX3Tu9y7/a-cat-belling-problem-for-fdt",
+      "https://www.lesswrong.com/posts/MSk9tqAmrmeasFgAZ/human-military-relevance-is-more-important-than-economic",
+      "https://www.lesswrong.com/posts/dBEDh2WeZfhuiDnJ5/pacing-ai-via-compute-reallocation"
     ],
     "https://www.quantamagazine.org/feed/": [
       "https://www.quantamagazine.org/the-jellies-that-evolved-a-different-way-to-keep-time-20260320",
@@ -6069,6 +6080,17 @@
     "dbe27177e819e3b6ed60a3b2f04638ba7acff2c1",
     "7d35fd304f80b81b7b97003bdeb1ea16bb1437ba",
     "af71b5024d4072bf102b2e2e3c7c0e1970645447",
-    "7f99f24857f6d06df62f396fa91e7042522a87fc"
+    "7f99f24857f6d06df62f396fa91e7042522a87fc",
+    "a85931427f69fb98998bd6e76f7d1a0978e7301b",
+    "9e5e0210f3d4acf9db7b762f2690a789a7663ada",
+    "7e7a4d0034f29c2fa953bf1ea57d92c8a71297c9",
+    "aee21d1c7c9ad06876364ce9b2b9795c93fe3e15",
+    "6a36d12d8790bc28c964604f93371365f44aa18d",
+    "cfe7c95b77f873a7336e5670349954cb1d68339e",
+    "31b75827a8bf92e06bc387cba319680e8e06eb69",
+    "5fd0f4a1d6fbb0aabc5fcb46ef7eb8757d552692",
+    "2a0bbb52e8294b95310c20cc10041130df0b9957",
+    "84afc701efcbd069810924ad42ceb8e58e3cf3cc",
+    "7f899f771584b06274a60ec8de512348fe9bdab6"
   ]
 }
