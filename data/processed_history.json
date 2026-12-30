@@ -489,7 +489,8 @@
       "https://seths.blog/2026/12/almanak",
       "https://seths.blog/2026/12/no-secret-code",
       "https://seths.blog/2026/12/would-you-rather",
-      "https://seths.blog/2026/12/slogans-vs-positioning"
+      "https://seths.blog/2026/12/slogans-vs-positioning",
+      "https://seths.blog/2026/12/age-of-slop-age-of-possibility"
     ],
     "https://fs.blog/feed/": [
       "https://fs.blog/knowledge-project-podcast/outliers-jw-marriott",
@@ -1430,7 +1431,10 @@
       "https://nautil.us/more-people-keep-their-new-years-resolutions-than-you-might-think-1287962",
       "https://nautil.us/why-did-we-put-canaries-in-coal-mines-1287959",
       "https://nautil.us/hubble-spots-a-host-star-dramatically-stripping-away-a-planets-atmosphere-1287950",
-      "https://nautil.us/zombie-ant-fungus-victims-tend-to-linger-in-graveyards-1287944"
+      "https://nautil.us/zombie-ant-fungus-victims-tend-to-linger-in-graveyards-1287944",
+      "https://nautil.us/mammals-may-have-more-blueprints-for-limb-regeneration-than-previously-thought-1288088",
+      "https://nautil.us/how-scientists-turned-a-fish-into-a-laser-1288082",
+      "https://nautil.us/a-tiny-gender-bending-worm-proves-even-stranger-than-expected-1288069"
     ],
     "https://nav.al/rss": [
       "https://nav.al/in-the-arena",
@@ -1892,7 +1896,8 @@
       "https://www.themarginalian.org/2026/12/26/henry-miller-watercolor",
       "https://www.themarginalian.org/2026/12/26/mary-oliver-upstream-creativity-power-time",
       "https://www.themarginalian.org/2026/12/28/best-of-2026",
-      "https://www.themarginalian.org/2026/12/28/le-guin-life"
+      "https://www.themarginalian.org/2026/12/28/le-guin-life",
+      "https://www.themarginalian.org/2026/12/28/virginia-woolf-truth"
     ],
     "https://www.noemamag.com/feed/": [
       "https://www.noemamag.com/after-the-ai-revolution",
@@ -2634,7 +2639,9 @@
       "https://scottaaronson.blog/?p=10014",
       "https://scottaaronson.blog/?p=10496",
       "https://scottaaronson.blog/?p=10506",
-      "https://scottaaronson.blog/?p=10494"
+      "https://scottaaronson.blog/?p=10494",
+      "https://scottaaronson.blog/?p=10490",
+      "https://scottaaronson.blog/?p=10487"
     ],
     "https://www.lesswrong.com/feed.xml?view=curated-rss": [
       "https://www.lesswrong.com/posts/KWdtL8iyCCiYud9mw/persona-parasitology",
@@ -2688,7 +2695,8 @@
       "https://www.lesswrong.com/posts/HdDzazyjGtw9u6nrt/the-seven-virtues-of-informing",
       "https://www.lesswrong.com/posts/drteSvhc4fX3Tu9y7/a-cat-belling-problem-for-fdt",
       "https://www.lesswrong.com/posts/MSk9tqAmrmeasFgAZ/human-military-relevance-is-more-important-than-economic",
-      "https://www.lesswrong.com/posts/dBEDh2WeZfhuiDnJ5/pacing-ai-via-compute-reallocation"
+      "https://www.lesswrong.com/posts/dBEDh2WeZfhuiDnJ5/pacing-ai-via-compute-reallocation",
+      "https://www.lesswrong.com/posts/AwcyR5TEF4xHRZRNa/dec-20-23-2026-business-as-usual"
     ],
     "https://www.quantamagazine.org/feed/": [
       "https://www.quantamagazine.org/the-jellies-that-evolved-a-different-way-to-keep-time-20260320",
@@ -2956,7 +2964,9 @@
       "https://www.overcomingbias.com/p/ai-a-perfect-storm-of-abstractions",
       "https://www.overcomingbias.com/p/low-vibes-metric-governance",
       "https://www.overcomingbias.com/p/adaptive-goals-are-partisan",
-      "https://www.overcomingbias.com/p/how-far-will-we-fall"
+      "https://www.overcomingbias.com/p/how-far-will-we-fall",
+      "https://www.overcomingbias.com/p/how-common-quiet-expansionists",
+      "https://www.overcomingbias.com/p/why-arent-they-terrified"
     ],
     "https://www.technologyreview.com/feed/": [
       "https://www.technologyreview.com/2026/03/18/1134371/the-download-the-pentagons-new-ai-plans-and-next-gen-nuclear-reactors",
@@ -6111,6 +6121,16 @@
     "5a59719d093e80d735d7978682a9df74b8d739ee",
     "653b9a512efccf297bb92ae4bff7f474e4d9caed",
     "d754908e2d31769f0fbe8653343ac35d3426f928",
-    "5d9b577b85433b2dfb15bef5e5f8893c62390b5d"
+    "5d9b577b85433b2dfb15bef5e5f8893c62390b5d",
+    "5f88dc0b44b10db085378459233e1661027a53ab",
+    "4e5f946a39b86861c1b1447f805b60dd722c8906",
+    "c7ef2429f4bcd4a69c1a260bbcb52f37900059b0",
+    "8effb5c5e6fe497387f75ebd3dc0a6dfbf01a08f",
+    "d27f15e3f9788bb4425fcf56cce44ae81af00955",
+    "6f0285c2353c12c2d002d823fd8f8111e47fac1e",
+    "ca1241aa367287cfdb5ff27a910b6836253cd3bc",
+    "5625357a9a3567a7b987ba2923645536228f3417",
+    "f89b059f6a7cec6a4b608708a30af8fd33e001e8",
+    "375786d855090a46392312efbd8c340fda04bb58"
   ]
 }
