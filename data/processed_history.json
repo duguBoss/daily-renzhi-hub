@@ -490,7 +490,8 @@
       "https://seths.blog/2026/12/no-secret-code",
       "https://seths.blog/2026/12/would-you-rather",
       "https://seths.blog/2026/12/slogans-vs-positioning",
-      "https://seths.blog/2026/12/age-of-slop-age-of-possibility"
+      "https://seths.blog/2026/12/age-of-slop-age-of-possibility",
+      "https://seths.blog/2026/12/toward-magic"
     ],
     "https://fs.blog/feed/": [
       "https://fs.blog/knowledge-project-podcast/outliers-jw-marriott",
@@ -527,7 +528,8 @@
       "https://fs.blog/knowledge-project-podcast/bing-gordon",
       "https://fs.blog/knowledge-project-podcast/outliers-david-ogilvy",
       "https://fs.blog/knowledge-project-podcast/ron-johnson",
-      "https://fs.blog/knowledge-project-podcast/2026-year-in-review"
+      "https://fs.blog/knowledge-project-podcast/2026-year-in-review",
+      "https://fs.blog/knowledge-project-podcast/joe-hudson"
     ],
     "https://nautil.us/feed": [
       "https://nautil.us/baby-boomers-are-a-transition-generation-in-our-longevity-crisis-1278749",
@@ -1434,7 +1436,9 @@
       "https://nautil.us/zombie-ant-fungus-victims-tend-to-linger-in-graveyards-1287944",
       "https://nautil.us/mammals-may-have-more-blueprints-for-limb-regeneration-than-previously-thought-1288088",
       "https://nautil.us/how-scientists-turned-a-fish-into-a-laser-1288082",
-      "https://nautil.us/a-tiny-gender-bending-worm-proves-even-stranger-than-expected-1288069"
+      "https://nautil.us/a-tiny-gender-bending-worm-proves-even-stranger-than-expected-1288069",
+      "https://nautil.us/male-birds-with-cheating-mates-spy-on-their-neighbors-more-1288085",
+      "https://nautil.us/are-humans-getting-more-intelligent-or-less-1288093"
     ],
     "https://nav.al/rss": [
       "https://nav.al/in-the-arena",
@@ -1897,7 +1901,9 @@
       "https://www.themarginalian.org/2026/12/26/mary-oliver-upstream-creativity-power-time",
       "https://www.themarginalian.org/2026/12/28/best-of-2026",
       "https://www.themarginalian.org/2026/12/28/le-guin-life",
-      "https://www.themarginalian.org/2026/12/28/virginia-woolf-truth"
+      "https://www.themarginalian.org/2026/12/28/virginia-woolf-truth",
+      "https://www.themarginalian.org/2026/12/30/new-years-eve-rebecca-elson",
+      "https://www.themarginalian.org/2026/12/30/c-s-lewis-schedule"
     ],
     "https://www.noemamag.com/feed/": [
       "https://www.noemamag.com/after-the-ai-revolution",
@@ -2606,7 +2612,8 @@
       "https://www.astralcodexten.com/p/the-terrible-two",
       "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
       "https://www.astralcodexten.com/p/what-child-is-this",
-      "https://www.astralcodexten.com/p/open-thread-466"
+      "https://www.astralcodexten.com/p/open-thread-466",
+      "https://www.astralcodexten.com/p/vox-populi-68-vox-dei"
     ],
     "https://www.scottaaronson.com/blog/?feed=rss2": [
       "https://scottaaronson.blog/?p=9615",
@@ -2641,7 +2648,10 @@
       "https://scottaaronson.blog/?p=10506",
       "https://scottaaronson.blog/?p=10494",
       "https://scottaaronson.blog/?p=10490",
-      "https://scottaaronson.blog/?p=10487"
+      "https://scottaaronson.blog/?p=10487",
+      "https://scottaaronson.blog/?p=10454",
+      "https://scottaaronson.blog/?p=10448",
+      "https://scottaaronson.blog/?p=10430"
     ],
     "https://www.lesswrong.com/feed.xml?view=curated-rss": [
       "https://www.lesswrong.com/posts/KWdtL8iyCCiYud9mw/persona-parasitology",
@@ -6131,6 +6141,16 @@
     "ca1241aa367287cfdb5ff27a910b6836253cd3bc",
     "5625357a9a3567a7b987ba2923645536228f3417",
     "f89b059f6a7cec6a4b608708a30af8fd33e001e8",
-    "375786d855090a46392312efbd8c340fda04bb58"
+    "375786d855090a46392312efbd8c340fda04bb58",
+    "1e4497e52aa349c87cc3a73d4f5fdf910eb71cd7",
+    "81b200c95f20d774e50eb24d4cd7ec74062d5db8",
+    "77663bba2233d7f285a1bf7cf1afae50b655d1ac",
+    "e7e8ac32c2371c4edaa106c7bd61a548c08dbb8a",
+    "70a3bd61e0fc829f6e2d204d3190bb19f339541e",
+    "61106dc8d3d957797b7bff608e304e9a7f555378",
+    "e43a9247b652c5c70a62405d63c06c339442d845",
+    "1a42976136f893c41d692006f0420e9eb8a3918a",
+    "f1ae6640074d62227588599ef8b5d9d2edfb98a4",
+    "67b0146d3b98ac1f9bae1017ff6c8554b0427ede"
   ]
 }
